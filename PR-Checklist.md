@@ -7,23 +7,22 @@
 
 ### `Readme`
 * has a short description with an optional link to reference
-* described Styles and Settings
+* has described Styles and Settings
   * don't forget for default values(if they have)
-* described Event Handlers and Bindable Properties
-* described Actions
+* has described Event Handlers and Bindable Properties
+* has described Actions
 * check grammar and translate with Grammarly and https://www.reverso.net/
 
 ### `component.json`
 * has description
 * has a custom icon
-* has labels and descriptions
+* has labels and handler descriptions
 * hasn't empty fields
 
 ### PR should have:
 * name: `BKNDLSS-<ticket-number> <component-name>`
 * meaningful branch name(ex.: `bl-test-component` or `bl-test-components-<ticket-number>` for fixes)
 * screenshots of component with different themes/modes/options depend on component API.
-
 
 ### Ticket:
 * leave PR link in comments
