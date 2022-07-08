@@ -31,9 +31,11 @@ Desription: `directory` | _file.js_
          * subcomponents (it could be file or directory, depends on counts of file.
          * `helpers`
            * here must be all files which you use to decompose your logic. Some utils/constants/hooks/etc.
-         * `lib`
+         * `lib` (all files inside must be compressed)
+           * _\<library-name\>.js_ 
            * `<library-name>`
-             * _index.js_ (with compressed sources)
+             * _lib-file-1.js_ 
+             * _lib-file-2.js_ 
        * `styles`
          * _index.less_
          * _another-styles.less_
