@@ -19,3 +19,12 @@
 * has labels and descriptions
 * hasn't empty fields
 
+### PR should have:
+* name: `BKNDLSS-<ticket-number> <component-name>`
+* meaningful branch name(ex.: `bl-test-component` or `bl-test-components-<ticket-number>` for fixes)
+* screenshots of component with different themes/modes/options depend on component API.
+
+
+### Ticket:
+* leave PR link in comments
+* assign it to the reviewer
