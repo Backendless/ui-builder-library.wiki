@@ -11,6 +11,15 @@ very-long-style-name.less
 ***
 
 
+### General rules
+
+* Don't create an external directory for 1-2 file
+* Don't create an external file for each function that you have. You may leave it below the component, or combine a bunch of functions in one file.
+
+
+***
+
+
 ### Component structure
 
 Desription: `directory` | _file.js_
