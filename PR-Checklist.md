@@ -8,7 +8,8 @@
 ### `Readme`
 * has a short description with an optional link to reference
 * has described Styles and Settings
-  * don't forget for default values(if they have)
+  * describe default values(if it has)
+  * describe all possible values(for select type)
 * has described Event Handlers and Bindable Properties
 * has described Actions
 * check grammar and translate with Grammarly and https://www.reverso.net/
