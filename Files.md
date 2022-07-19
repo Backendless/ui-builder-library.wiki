@@ -5,6 +5,7 @@ Examples:
 ```
 some-component.js
 very-long-style-name.less
+use-custom-hook.js
 ```
 
 
