@@ -14,6 +14,22 @@
 * has described Actions
 * check grammar and translate with Grammarly and https://www.reverso.net/
 
+Default values examples:
+
+| Type        | Value                                          |
+|-------------|------------------------------------------------|
+| Number      | 0, 100, -100                                   |
+| String      | "foo", "bar"                                   |
+| Boolean     | `true`, `false`                                |
+| Object      | { prop1: 100, prop2: `true`, prop3: `String` } |
+| Any of type | `String` `Boolean` `Number` `Object`           |
+
+If we should describe a property that accepts certain strings, we must write:
+
+"foo" | "bar" | "buz"
+
+For generating tables use: https://www.tablesgenerator.com/markdown_tables
+
 ### `component.json`
 * has description
 * has a custom icon
