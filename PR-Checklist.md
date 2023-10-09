@@ -3,7 +3,9 @@
 * run IDE formatting on all files
 * create README
 * check gitignore(must include dist)
-* if you use some external library, check if it compressed
+* if you use some external library:
+  * check if it compressed
+  * it should be under `lib` directory
 
 ### `Readme`
 * has a short description with an optional link to reference
